@@ -1,0 +1,16 @@
+# segredos: nunca versionar
+.ssh/
+.gnupg/
+*.pem
+*.key
+.secrets.env
+home/.config/gh/
+home/.config/rclone/
+
+# lixo / gerado
+__pycache__/
+*.bak
+*.bak-*
+*.pre-lua
+*.autogerado-*
+.initial_startup_done

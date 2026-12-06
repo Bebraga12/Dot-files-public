@@ -1,0 +1,8 @@
+[Unit]
+Description=Atualiza o tema do Orca quando o pywal muda as cores
+
+[Path]
+PathChanged=%h/.cache/wal/colors.json
+
+[Install]
+WantedBy=default.target

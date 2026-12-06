@@ -1,0 +1,23 @@
+ /* wallust template - colors-waybar */
+
+ @define-color foreground #F0F0F9;
+ @define-color background #151519;
+ @define-color background-alt rgba(21,21,25,0.25);
+ @define-color cursor #8C9BC6;
+ 
+ @define-color color0 #3C3C41;
+ @define-color color1 #0C0E20;
+ @define-color color2 #1E346E;
+ @define-color color3 #1E346E;
+ @define-color color4 #78341E;
+ @define-color color5 #4E639A;
+ @define-color color6 #9F9EB3;
+ @define-color color7 #E1E1EF;
+ @define-color color8 #9E9DA7;
+ @define-color color9 #10132B;
+ @define-color color10 #284693;
+ @define-color color11 #284693;
+ @define-color color12 #A04528;
+ @define-color color13 #6884CD;
+ @define-color color14 #D4D3EF;
+ @define-color color15 #E1E1EF; 

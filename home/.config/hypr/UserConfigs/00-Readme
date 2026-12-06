@@ -1,0 +1,7 @@
+UserConfigs
+
+1.) Evite renomear arquivos desta pasta: eles são carregados pelo hyprland.conf em ~/.config/hypr.
+
+2.) Coloque aqui as suas personalizações (atalhos, regras de janela, decoração, etc).
+
+3.) Antes de criar um atalho novo, confira se ele não conflita com os atalhos padrão (SUPER + H mostra a lista).

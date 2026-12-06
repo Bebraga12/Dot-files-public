@@ -1,0 +1,70 @@
+/* wallust template - colors-vivaldi (gerado automaticamente, não edite o .css de saída) */
+:root, #browser, #browser.theme-dark, #browser.theme-light {
+  --colorBg: color-mix(in srgb, {{background}} 78%, {{color4}}) !important;
+  --colorBgDark: color-mix(in srgb, color-mix(in srgb, {{background}} 78%, {{color4}}) 85%, black) !important;
+  --colorBgDarker: color-mix(in srgb, color-mix(in srgb, {{background}} 78%, {{color4}}) 70%, black) !important;
+  --colorBgLight: color-mix(in srgb, color-mix(in srgb, {{background}} 78%, {{color4}}) 88%, {{foreground}}) !important;
+  --colorBgLighter: color-mix(in srgb, color-mix(in srgb, {{background}} 78%, {{color4}}) 78%, {{foreground}}) !important;
+  --colorBgLightIntense: color-mix(in srgb, color-mix(in srgb, {{background}} 78%, {{color4}}) 70%, {{foreground}}) !important;
+  --colorBgAlpha: rgba({{background | rgb}}, 0.6) !important;
+  --colorBgAlphaHeavy: rgba({{background | rgb}}, 0.8) !important;
+  --colorBgAlphaBlur: rgba({{background | rgb}}, 0.6) !important;
+  --colorBgIntense: color-mix(in srgb, color-mix(in srgb, {{background}} 78%, {{color4}}) 85%, black) !important;
+  --colorFg: {{foreground}} !important;
+  --colorFgIntense: {{foreground}} !important;
+  --colorFgFaded: color-mix(in srgb, {{foreground}} 70%, color-mix(in srgb, {{background}} 78%, {{color4}})) !important;
+  --colorFgFadedMore: color-mix(in srgb, {{foreground}} 50%, color-mix(in srgb, {{background}} 78%, {{color4}})) !important;
+  --colorFgFadedMost: color-mix(in srgb, {{foreground}} 30%, color-mix(in srgb, {{background}} 78%, {{color4}})) !important;
+  --colorFgAlpha: rgba({{foreground | rgb}}, 0.15) !important;
+  --colorBorder: color-mix(in srgb, color-mix(in srgb, {{background}} 78%, {{color4}}) 80%, {{foreground}}) !important;
+  --colorBorderIntense: color-mix(in srgb, color-mix(in srgb, {{background}} 78%, {{color4}}) 65%, {{foreground}}) !important;
+  --colorBorderSubtle: color-mix(in srgb, color-mix(in srgb, {{background}} 78%, {{color4}}) 90%, {{foreground}}) !important;
+  --colorAccentBg: {{color4}} !important;
+  --colorAccentBgDark: color-mix(in srgb, {{color4}} 80%, black) !important;
+  --colorAccentBgDarker: color-mix(in srgb, {{color4}} 65%, black) !important;
+  --colorAccentBgAlpha: rgba({{color4 | rgb}}, 0.6) !important;
+  --colorAccentBgAlphaHeavy: rgba({{color4 | rgb}}, 0.8) !important;
+  --colorAccentFg: {{foreground}} !important;
+  --colorAccentBorder: color-mix(in srgb, {{color4}} 70%, black) !important;
+  --colorHighlightBg: {{color12}} !important;
+  --colorHighlightBgDark: color-mix(in srgb, {{color12}} 80%, black) !important;
+  --colorHighlightBgAlpha: rgba({{color12 | rgb}}, 0.5) !important;
+  --colorHighlightFg: {{background}} !important;
+  --colorWindowBg: var(--colorBg) !important;
+  --colorTabBar: var(--colorBg) !important;
+}
+
+/* tela inicial: wallpaper atual (com degradê da paleta como reserva) em vez do cinza do tema */
+:root, #browser {
+  --browserBackgroundColor: color-mix(in srgb, {{background}} 78%, {{color4}}) !important;
+  --browserBackgroundImage: url("wallpaper.jpg"), linear-gradient(160deg, {{color2}}, color-mix(in srgb, {{background}} 78%, {{color4}}) 60%) !important;
+}
+
+/* barra de endereço centralizada (ela fica no painel lateral recolhido, então centraliza pelo pai) */
+*:has(> .UrlBar-AddressField) {
+  justify-content: center !important;
+  width: 100% !important;
+  flex: 1 1 auto !important;
+}
+.UrlBar-AddressField {
+  flex: 0 1 900px !important;
+  max-width: 900px !important;
+  margin-inline: auto !important;
+}
+
+/* tudo da mesma cor: painel lateral (aberto ou recolhido), barra do painel, abas e janela */
+#browser, #main, #panels, #panels-container, #switch, .panel-group, .panel, #tabs-tabbar-container,
+#tabs-container, .toolbar-vertical, .toolbar-panel, .auto-hide-wrapper, #header, .mainbar,
+.toolbar-mainbar, .toolbar-statusbar, footer {
+  background-color: var(--colorBg) !important;
+}
+
+/* faixa do painel (botão de recolher/abrir): mesma cor sempre, sem mudar no hover */
+#panel_switch, #panel_switch:hover, .unified-ui #panel_switch:hover {
+  background-color: var(--colorBg) !important;
+}
+
+/* contador de notificação nas abas (ex.: "71" do WhatsApp): número branco */
+.tab .button-badge {
+  color: #ffffff !important;
+}

@@ -1,0 +1,11 @@
+ /* wallust template - colors-swaync */
+
+@define-color text #F0F0F9;
+@define-color background rgba(21,21,25,0.25);
+@define-color background-alt #151519;
+@define-color cursor #8C9BC6;
+@define-color hovered #A04528;
+@define-color button-background #9F9EB3;
+@define-color button-active #1E346E;
+@define-color border #10132B;
+@define-color urgent #E1E1EF;

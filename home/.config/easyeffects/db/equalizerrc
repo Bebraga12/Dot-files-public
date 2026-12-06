@@ -1,0 +1,11 @@
+[soe][Equalizer#0#left]
+band0Gain=4.310000000000002
+band1Gain=6.079999999999998
+band2Gain=5.18
+band3Gain=1.4100000000000037
+
+[soe][Equalizer#0#right]
+band0Gain=4.310000000000002
+band1Gain=6.079999999999998
+band2Gain=5.18
+band3Gain=1.4100000000000037

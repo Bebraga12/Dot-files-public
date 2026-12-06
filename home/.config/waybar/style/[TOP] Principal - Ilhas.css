@@ -1,0 +1,19 @@
+/* Tema do layout "[TOP] Principal - Ilhas"
+   Herda tudo da Principal e só sobrescreve o que muda aqui. */
+
+@import "style/[TOP] Principal.css";
+
+/* barra transparente */
+window#waybar {
+  background: transparent;
+  padding: 0;
+}
+
+/* fundo só atrás de cada grupo de módulos */
+.modules-left,
+.modules-center,
+.modules-right {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 17px;
+  padding: 3px 6px;
+}

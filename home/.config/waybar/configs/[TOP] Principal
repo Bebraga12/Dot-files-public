@@ -1,0 +1,37 @@
+{
+	"include": [
+		"$HOME/.config/waybar/Modules",
+		"$HOME/.config/waybar/ModulesWorkspaces",
+		"$HOME/.config/waybar/ModulesCustom",
+		"$HOME/.config/waybar/ModulesGroups",
+		"$HOME/.config/waybar/UserModules"
+	],
+	"output": "DP-1",
+	"layer": "top",
+	"exclusive": true,
+	"passthrough": false,
+	"position": "top",
+	"spacing": 5,
+	"fixed-center": true,
+	"ipc": true,
+	"margin-top": 5,
+	"width": 1912,
+	"modules-left": [
+        "group/app_drawer",
+        "clock#5",
+        "mpris",
+		"custom/cava"
+    ],
+    "modules-center": [
+        "hyprland/workspaces#kanji"
+    ],
+	"modules-right": [
+		"tray",
+		"cpu",
+		"memory",
+		"pulseaudio#microphone",
+		"pulseaudio#1",
+		"group/notify",
+		"custom/power"
+	]
+}
